@@ -354,12 +354,7 @@ app.post('/api/chat', async (req, res) => {
     }
 
     try {
-        // Mock logic if API key is not provided/placeholder
-        if (NVIDIA_API_KEY === '$NVIDIA_API_KEY') {
-            return setTimeout(() => {
-                res.json({ reply: 'This is a mock response because no NVIDIA API key was found in your environment variables. Please set NVIDIA_API_KEY to see real AI responses!' });
-            }, 1000);
-        }
+
 
         const payload = {
             "model": "qwen/qwen3.5-122b-a10b",
